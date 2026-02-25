@@ -73,6 +73,36 @@ Dự án được khởi tạo bằng `Next.js` (App Router) và trình quản l
 
 ---
 
+## 📁 Cấu trúc Thư mục (Folder Structure)
+
+Dự án tuân thủ cấu trúc App Router tiêu chuẩn của Next.js:
+
+```text
+client-book-wellness/
+├── app/                  # Chứa toàn bộ logic định tuyến (App Router)
+│   ├── chat/             # Giao diện trò chuyện với Trợ lý ảo PsyBot AI
+│   ├── docs/             # Giao diện trình đọc sách PDF tương tác
+│   ├── globals.css       # File CSS toàn cục chứa các biến màu Tailwind & Theme
+│   ├── layout.tsx        # Layout gốc, nạp Font chữ (Inter, Lora) và định dạng base
+│   └── page.tsx          # Trang chủ Landing Page (Khu vực Hero, Lý thuyết, Phương pháp)
+├── components/           # Các Component React dùng chung
+│   ├── ui/               # Tập hợp các UI Components cơ bản từ shadcn/ui (Button, Card, v.v)
+│   ├── fade-in.tsx       # Component hỗ trợ hiệu ứng hiển thị Fade In khi cuộn trang
+│   └── pdf-flipbook.tsx  # Component xử lý hiển thị PDF với hiệu ứng lật trang 3D
+├── lib/                  # Chứa các hàm tiện ích
+│   └── utils.ts          # Hàm tiện ích dùng chung (ví dụ: gộp class cn)
+├── public/               # Chứa các file tĩnh (Static assets)
+│   ├── bot-avatar.png    # Ảnh đại diện cho AI PsyBot
+│   └── sach moi.pdf      # File sách định dạng PDF
+├── components.json       # Tệp cấu hình cho shadcn/ui
+├── next.config.ts        # Tệp cấu hình cho Next.js
+├── tailwind.config.ts    # Tệp cấu hình giao diện của Tailwind CSS
+├── tsconfig.json         # Tệp cấu hình gốc của TypeScript
+└── package.json          # Tệp định nghĩa các dependencies và scripts (pnpm)
+```
+
+---
+
 ## 👥 Đội ngũ thực hiện
 
 Cuốn "PSYBOOK AI - Sổ tay Tâm lý Thông minh" được biên soạn và phát triển dựa trên sự cống hiến của:
